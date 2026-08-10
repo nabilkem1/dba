@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+PRODID:-//44.237.142.169//NONSGML iCalcreator 2.6//
+VERSION:2.0
+BEGIN:VEVENT
+UID:1434336512@scheduling
+DTSTAMP:20250311T022346Z
+DESCRIPTION:Client time zone: America/Toronto\nName: NABIL KEMERCHOU\nPhone
+ : +15147093877\nEmail: nabil_kem@hotmail.com\n\n\n============\nFirst Time
+  Buyer?: no\n\nWhat Can We Help With?: Renewal\n\nHow Did You Hear About S
+ ue?: Other\n\nAdditional Comments: \n\n\nChange Appointment: https://app.a
+ cuityscheduling.com/schedule.php?owner=22077924&action=appt&id%5B%5D=f24ee
+ fef3b94d7cbaed8b0d421f97ff4&ref=calendar\n
+DTSTART:20250317T160000Z
+DTEND:20250317T163000Z
+LOCATION:
+SUMMARY:Mortgages With Sue: Consultation by Phone (Sue Hameed)
+END:VEVENT
+END:VCALENDAR

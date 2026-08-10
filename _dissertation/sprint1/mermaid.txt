@@ -1,0 +1,42 @@
+---
+config:
+  layout: dagre
+---
+flowchart TB
+    Start(["Mixed-Method Research Approach<br>Design Science Research Framework"]) --> Phase1["<b>Phase 1</b><br>Expert Reasoning Capture &amp; Analysis"] & Phase2["<b>Phase 2</b><br>Controlled Experimental Evaluation"] & Phase3["<b>Phase 3</b><br>Technology Adoption Analysis"]
+    Phase1 --> P1_Sample["Purposive Sampling<br>3-5 Expert Planners"]
+    P1_Sample --> P1_Method["Semi-Structured Interviews"]
+    P1_Method --> P1_Analysis["Thematic Analysis"]
+    P1_Analysis --> P1_Output["Rules, Patterns &amp;<br>Decision-Making Pathways"]
+    Phase2 --> P2_Sample["Purposive Sampling<br>20-30 Planners<br>Mixed Experience Levels"]
+    P2_Sample --> P2_Design["Within-Subjects Design<br>Paired Design"]
+    P2_Design --> P2_Manual["Manual Method<br>Baseline"] & P2_Auto1["LLM Tool<br>Pre-trained Model"] & P2_Auto2["LLM Tool<br>Fine-tuned Model"]
+    P2_Manual --> P2_Metrics["Performance Metrics"]
+    P2_Auto1 --> P2_Metrics
+    P2_Auto2 --> P2_Metrics
+    P2_Metrics --> P2_Analysis@{ label: "Statistical Analysis<br>Paired t-tests<br>Fisher's Exact Test" }
+    P2_Analysis --> P2_Output["Addresses SQ1, SQ2, SQ5<br>Time, Accuracy, Satisfaction"]
+    Phase3 --> P3_Quant["Quantitative Assessment<br>UTAUT Questionnaire"] & P3_Qual["Qualitative Exploration<br>Semi-Structured Interviews"]
+    P3_Quant --> P3_Analysis["Correlation Analysis<br>Multiple Regression"]
+    P3_Qual --> P3_Theme["Thematic Analysis"]
+    P3_Analysis --> P3_Integration["Integration of Findings"]
+    P3_Theme --> P3_Integration
+    P3_Integration --> P3_Output["Addresses SQ4<br>Adoption Factors &amp;<br>Behavioral Intentions"]
+    P1_Output --> Final["Comprehensive<br>Research Outcomes"]
+    P2_Output --> Final
+    P3_Output --> Final
+    P2_Analysis@{ shape: rect}
+     P2_Design:::Aqua
+     P2_Design:::Peach
+     P2_Design:::Ash
+    classDef Aqua stroke-width:1px, stroke-dasharray:none, stroke:#46EDC8, fill:#DEFFF8, color:#378E7A
+    classDef Peach stroke-width:1px, stroke-dasharray:none, stroke:#FBB35A, fill:#FFEFDB, color:#8F632D
+    classDef Ash stroke-width:1px, stroke-dasharray:none, stroke:#999999, fill:#EEEEEE, color:#000000
+    style Start fill:#e1f5ff
+    style Phase1 fill:#fff4e1
+    style Phase2 fill:#ffe1f5
+    style Phase3 fill:#e1ffe1
+    style P1_Output fill:#ffd700
+    style P2_Output fill:#ffd700
+    style P3_Output fill:#ffd700
+    style Final fill:#f0f0f0

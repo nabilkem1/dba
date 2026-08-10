@@ -1,0 +1,33 @@
+# System metadata files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary MS Office lock & auto-save files
+~$*.doc*
+~$*.xls*
+~$*.ppt*
+*.tmp
+
+# Installers & Executables
+*.pkg
+*.dmg
+*.exe
+*.iso
+
+# Python & Jupyter cache (if applicable)
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Node / Web dependencies (if applicable)
+node_modules/
+
+# Environment / Secret files
+.env
+.env.*
